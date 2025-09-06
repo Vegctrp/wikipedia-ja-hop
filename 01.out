@@ -1,0 +1,24 @@
+Total pages: 3016140
+final page xml:   <page>
+    <title>Wikipedia:削除依頼/ノート:少女時代 (曖昧さ回避)</title>
+    <ns>4</ns>
+    <id>5134341</id>
+    <revision>
+      <id>106288785</id>
+      <parentid>106288311</parentid>
+      <timestamp>2025-09-01T19:05:25Z</timestamp>
+      <contributor>
+        <username>フューチャー</username>
+        <id>62524</id>
+      </contributor>
+      <comment>/* ノート:少女時代_(曖昧さ回避)（履歴 / ログ / リンク元） */</comment>
+      <origin>106288785</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1326" sha1="eqydlmrd10ffaoye2sb9rl12u835uer" xml:space="preserve">=== {{Page|ノート:少女時代_(曖昧さ回避)}} ===
+[[ノート:少女時代 (音楽グループ)]]での議論によって標準名前空間のページは移動できたのですが、ノートの移動は履歴が残っていてできませんでした。ケースC ([[WP:DP#c]])に該当すると考え削除を依頼します。
+* {{AFD|削除}} 依頼者票。--[[利用者:佐藤なにが|佐藤なにが]]（[[利用者‐会話:佐藤なにが|会話]]） 2025年9月1日 (月) 18:10 (UTC)
+* （コメント）[[ノート:少女時代]]は[[ノート:少女時代 (曖昧さ回避)]] からの統合が行われています[https://ja.m.wikipedia.org/w/index.php?title=%E3%83%8E%E3%83%BC%E3%83%88%3A%E5%B0%91%E5%A5%B3%E6%99%82%E4%BB%A3&amp;diff=17121875&amp;oldid=17113866]。執筆者名が記されているので削除しても履歴不継承にはならないかもしれませんが、移動することによって[[ノート:少女時代 (曖昧さ回避)]] を[[ノート:少女時代 (曖昧さ回避)]] に統合したという意味不明な記述になってしまいます。また記事本体と違いノートは移動しなくてもいいように思います。--[[利用者:フューチャー|フューチャー]]（[[利用者‐会話:フューチャー|会話]]） 2025年9月1日 (月) 19:05 (UTC)</text>
+      <sha1>eqydlmrd10ffaoye2sb9rl12u835uer</sha1>
+    </revision>
+  </page>
